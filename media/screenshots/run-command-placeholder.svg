@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Run command screenshot placeholder</title>
+  <desc id="desc">Placeholder illustration for the Placement Mode AI run-command experience.</desc>
+  <rect width="1280" height="720" fill="#f4f6fa" />
+  <rect x="0" y="0" width="1280" height="72" fill="#1f2430" />
+  <text x="40" y="46" font-family="Arial, sans-serif" font-size="28" fill="#ffffff">Placement Mode AI — Run Command Placeholder</text>
+  <rect x="70" y="120" width="1140" height="520" rx="20" fill="#ffffff" stroke="#d8dee9" stroke-width="2" />
+  <rect x="110" y="170" width="420" height="52" rx="12" fill="#3d8bfd" opacity="0.92" />
+  <text x="136" y="204" font-family="Arial, sans-serif" font-size="22" fill="#ffffff">Command Palette → Run Code with AI Debugger</text>
+  <rect x="110" y="260" width="1060" height="320" rx="16" fill="#0f172a" />
+  <text x="146" y="314" font-family="Courier New, monospace" font-size="22" fill="#8bd5ff">==============================</text>
+  <text x="146" y="350" font-family="Courier New, monospace" font-size="22" fill="#ffffff">Placement Mode AI Debugger</text>
+  <text x="146" y="386" font-family="Courier New, monospace" font-size="22" fill="#8bd5ff">==============================</text>
+  <text x="146" y="444" font-family="Courier New, monospace" font-size="20" fill="#d1d5db">Language: python</text>
+  <text x="146" y="478" font-family="Courier New, monospace" font-size="20" fill="#d1d5db">Execution Output: (no stdout)</text>
+  <text x="146" y="524" font-family="Courier New, monospace" font-size="20" fill="#fca5a5">Runtime Error: NameError on line 7</text>
+  <text x="146" y="560" font-family="Courier New, monospace" font-size="20" fill="#86efac">AI Review: explanation, corrected line, improvement, interview tip</text>
+</svg>
