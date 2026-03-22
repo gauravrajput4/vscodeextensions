@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Placement Mode AI icon placeholder</title>
+  <desc id="desc">Text-only placeholder icon for the Placement Mode AI extension.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#173b77" />
+      <stop offset="100%" stop-color="#3d8bfd" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="24" fill="url(#bg)" />
+  <rect x="20" y="24" width="88" height="80" rx="12" fill="#ffffff" opacity="0.14" />
+  <path d="M34 42h28c10.4 0 18 7.6 18 18s-7.6 18-18 18H48" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M62 42l24 22-24 22" fill="none" stroke="#9ee7ff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M36 90h24" fill="none" stroke="#9ee7ff" stroke-width="8" stroke-linecap="round" />
+</svg>

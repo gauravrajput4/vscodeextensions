@@ -1,0 +1,7 @@
+.git/**
+.gitignore
+.vscodeignore
+node_modules/**
+src/**
+tsconfig.json
+README-assets/**

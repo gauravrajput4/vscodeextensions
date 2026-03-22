@@ -1,0 +1,123 @@
+{
+  "name": "placement-mode-ai",
+  "displayName": "Placement Mode AI",
+  "description": "Run code on demand, detect failures, and get minimal-context Gemini-powered debugging guidance directly in VS Code.",
+  "version": "1.0.0",
+  "publisher": "placement-mode-ai",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/placement-mode-ai"
+  },
+  "homepage": "https://github.com/your-org/placement-mode-ai#readme",
+  "bugs": {
+    "url": "https://github.com/your-org/placement-mode-ai/issues"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Linters",
+    "Education",
+    "Other"
+  ],
+  "keywords": [
+    "ai debugger",
+    "gemini",
+    "code runner",
+    "runtime error",
+    "placement prep",
+    "interview prep",
+    "debugging",
+    "student developer"
+  ],
+  "icon": "media/icon.svg",
+  "activationEvents": [
+    "onCommand:placementModeAI.runCodeWithAIDebugger",
+    "onCommand:placementModeAI.setGeminiApiKey"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "placementModeAI.runCodeWithAIDebugger",
+        "title": "Run Code with AI Debugger",
+        "category": "Placement Mode AI"
+      },
+      {
+        "command": "placementModeAI.setGeminiApiKey",
+        "title": "Set Gemini API Key",
+        "category": "Placement Mode AI"
+      }
+    ],
+    "configuration": {
+      "title": "Placement Mode AI",
+      "properties": {
+        "placementModeAI.geminiModel": {
+          "type": "string",
+          "default": "gemini-1.5-flash",
+          "description": "Gemini model used for debugging responses."
+        },
+        "placementModeAI.apiTimeoutMs": {
+          "type": "number",
+          "default": 10000,
+          "minimum": 1000,
+          "maximum": 30000,
+          "description": "Timeout in milliseconds for Gemini API requests."
+        },
+        "placementModeAI.maxFileLines": {
+          "type": "number",
+          "default": 5000,
+          "minimum": 1,
+          "maximum": 5000,
+          "description": "Maximum file length eligible for AI debugging."
+        },
+        "placementModeAI.pythonCommand": {
+          "type": "string",
+          "default": "python",
+          "description": "Command used to run Python files."
+        },
+        "placementModeAI.nodeCommand": {
+          "type": "string",
+          "default": "node",
+          "description": "Command used to run JavaScript files."
+        },
+        "placementModeAI.javaCompilerCommand": {
+          "type": "string",
+          "default": "javac",
+          "description": "Command used to compile Java files."
+        },
+        "placementModeAI.javaRuntimeCommand": {
+          "type": "string",
+          "default": "java",
+          "description": "Command used to run compiled Java classes."
+        },
+        "placementModeAI.cppCompilerCommand": {
+          "type": "string",
+          "default": "g++",
+          "description": "Command used to compile C++ files."
+        },
+        "placementModeAI.executionTimeoutMs": {
+          "type": "number",
+          "default": 15000,
+          "minimum": 1000,
+          "maximum": 120000,
+          "description": "Timeout in milliseconds for local code execution."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "npx @vscode/vsce package",
+    "lint": "tsc -p ./ --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "@types/vscode": "^1.90.0",
+    "@vscode/vsce": "^3.2.2",
+    "typescript": "^5.4.5"
+  }
+}
